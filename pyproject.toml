@@ -1,0 +1,17 @@
+[build-system]
+requires = ['setuptools', 'wheel']
+build-backend = 'setuptools.build_meta'
+
+[project]
+name = 'static_analysis_detector'
+version = '0.1.0'
+authors = [
+    {name = 'Your Name', email = 'your.email@example.com'}
+]
+dependencies = ['networkx', 'pydot']
+readme = 'README.md'
+entry-points = {
+    console_scripts = {
+        'static_analysis_detector = static_analysis_detector.__main__:main'
+    }
+}

@@ -1,0 +1,9 @@
+import unittest
+from static_analysis_detector import main
+
+class TestRunner(unittest.TestCase):
+    def test_runner(self):
+        self.assertTrue(main())
+
+if __name__ == '__main__':
+    unittest.main()
